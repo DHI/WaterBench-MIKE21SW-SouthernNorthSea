@@ -53,3 +53,6 @@ WaterBench-MIKE21SW-SouthernNorthSea.zip
 
 # Observations
 .old_observations/
+
+# Old boundary files (kept for comparison)
+input_old/

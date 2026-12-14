@@ -3,7 +3,7 @@
 # Spectral wave model of the Southern North Sea
 This README provides practical and background information on the dataset. The dataset can be cited as:
 
-> DHI. (2025). Spectral wave model of the Southern North Sea: MIKE 21 SW model setup, outputs and observation data (1.0) [Data set].
+> DHI. (2026). Spectral wave model of the Southern North Sea: MIKE 21 SW model setup, outputs and observation data (4.0) [Data set].
 Zenodo. [https://doi.org/10.5281/zenodo.17099653](https://doi.org/10.5281/zenodo.17099653)
 
 See the [license](LICENSE) for details on data usage.

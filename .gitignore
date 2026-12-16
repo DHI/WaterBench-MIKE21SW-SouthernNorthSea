@@ -53,3 +53,9 @@ WaterBench-MIKE21SW-SouthernNorthSea.zip
 
 # Observations
 .old_observations/
+
+# Old boundary files (kept for comparison)
+input_old/
+
+# real boundary data folder
+boundary_data_path.ipynb

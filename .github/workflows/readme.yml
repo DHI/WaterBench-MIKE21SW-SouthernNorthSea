@@ -11,6 +11,8 @@ on:
 jobs:
   render-pdf:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout Repository
@@ -21,6 +23,9 @@ jobs:
 
       - name: Install TinyTeX
         run: quarto install tinytex --no-prompt
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Remove first line from README.md
         run: tail -n +2 README.md > README_nofirst.md  # Ignore the first 2 lines in README.md (Zenodo badge)

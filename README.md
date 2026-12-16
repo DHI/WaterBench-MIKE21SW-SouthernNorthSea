@@ -3,7 +3,7 @@
 # Spectral wave model of the Southern North Sea
 This README provides practical and background information on the dataset. The dataset can be cited as:
 
-> DHI. (2025). Spectral wave model of the Southern North Sea: MIKE 21 SW model setup, outputs and observation data (1.0) [Data set].
+> DHI. (2026). Spectral wave model of the Southern North Sea: MIKE 21 SW model setup, outputs and observation data (4.0) [Data set].
 Zenodo. [https://doi.org/10.5281/zenodo.17099653](https://doi.org/10.5281/zenodo.17099653)
 
 See the [license](LICENSE) for details on data usage.
@@ -94,7 +94,8 @@ The model outputs are provided both as point timeseries (dfs0) and as time-varyi
 | Zero crossing period | second | T02 |
 | Mean wave direction | degree | Mdir |
 
-These results are provided as a separate file on [Zenodo](https://doi.org/10.5281/zenodo.17099653). After running a simulation, a log file is generated. For the benchmark simulation, this log file is available in the [/model](/model) folder and contains details on parameter settings and runtime.
+These results are provided as a separate file on [Zenodo](https://doi.org/10.5281/zenodo.17099653). The benchmark simulation was run with MIKE 2024.
+After running a simulation, a log file is generated. For the benchmark simulation, this log file is available in the [/model](/model) folder and contains details on parameter settings and runtime.
 
 Running the MIKE software requires a license. Read more about [obtaining a license](https://www.dhigroup.com/technologies/mikepoweredbydhi/pricing) and about [academic licensing](https://www.dhigroup.com/technologies/mikepoweredbydhi/pricing/academic-licenses). If you already have a license, read the [step-by-step guide](https://manuals.mikepoweredbydhi.help/latest/Coast_and_Sea/MIKE_FM_HD_Step_By_Step.pdf) to learn how to run simulations.
 

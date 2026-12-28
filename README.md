@@ -41,7 +41,7 @@ The repository is organized in the following way
     + mesh file (.mesh)
     + area file with water levels and currents (.dfsu)
 - observations
-    + csv files containing observational data for model validation
+    + dfs0 files containing observational data for model validation, and a csv file with the station coordinates
 - code
     + Jupyter notebooks exploring the dataset
     + Jupyter notebooks for model validation using observations

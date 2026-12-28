@@ -1,4 +1,4 @@
-// Created     : 2026-12-28 10:44:34
+// Created     : 2026-12-22 8:1:42
 // DLL         : C:\Program Files (x86)\DHI\MIKE Zero\2027\bin\x64\pfs2004.dll
 // Version     : 25.0.3.20319
 
@@ -186,7 +186,7 @@
          format = 3
          soft_time_interval = 0.0
          constant_level = 0.0
-         file_name = |..\input\AreaHD.dfsu|
+         file_name = |..\input/AreaHD.dfsu|
          item_number = 1
          item_name = 'Surface elevation'
       EndSect  // DEPTH
@@ -200,7 +200,7 @@
          soft_time_interval = 0.0
          constant_x_velocity = 0.0
          constant_y_velocity = 0.0
-         file_name = |..\input\AreaHD.dfsu|
+         file_name = |..\input/AreaHD.dfsu|
          item_number_for_x_velocity = 2
          item_number_for_y_velocity = 3
          item_name_for_x_velocity = 'U velocity'
@@ -261,11 +261,11 @@
 
          [TEMPERATURE]
             Touched = 1
-            format = 0
+            format = 3
             constant_value = 10.0
-            file_name = ||
-            item_number = 1
-            item_name = ''
+            file_name = |.\/data/daca/DWF23/SW/Wind/StabCorr/2022-12-25_2023-10-01.dfs2|
+            item_number = 3
+            item_name = 'SST'
          EndSect  // TEMPERATURE
 
          [SALINITY]
@@ -293,30 +293,30 @@
 
          [PRESSURE]
             Touched = 1
-            format = 0
+            format = 3
             constant_value = 1013.0
-            file_name = ||
-            item_number = 1
-            item_name = ''
+            file_name = |.\/data/daca/DWF23/HD/WRF_Winds/v7/2022-12-25_2023-10-01.dfs2|
+            item_number = 3
+            item_name = 'Mean Sea Level Pressure'
          EndSect  // PRESSURE
 
          [TEMPERATURE]
             Touched = 1
-            format = 0
+            format = 3
             constant_value = 15.0
-            file_name = ||
+            file_name = |.\/data/daca/DWF23/SW/Wind/StabCorr/2022-12-25_2023-10-01.dfs2|
             item_number = 1
-            item_name = ''
+            item_name = 'T2'
             height_of_temperature_specification = 2.0
          EndSect  // TEMPERATURE
 
          [RELATIVE_HUMIDITY]
             Touched = 1
-            format = 0
+            format = 3
             constant_value = 70.0
-            file_name = ||
-            item_number = 1
-            item_name = ''
+            file_name = |.\/data/daca/DWF23/SW/Wind/StabCorr/2022-12-25_2023-10-01.dfs2|
+            item_number = 2
+            item_name = 'RH2'
             height_of_humidity_specification = 2.0
          EndSect  // RELATIVE_HUMIDITY
 
@@ -405,9 +405,9 @@
             type = 1
             format = 0
             constant_value = 0.01
-            file_name = ||
+            file_name = |.\/data/daca/DWF23/SW/Roughness/Roughness_005.dfsu|
             item_number = 1
-            item_name = ''
+            item_name = 'Nikuradse  '
             type_of_soft_start = 2
             soft_time_interval = 0.0
             reference_value = 0.0
@@ -594,7 +594,7 @@
             constant_values = 1.0, 8.0, 270.0, 5.0, 0.1, 16.0, 270.0, 32.0
             file_name = |..\input\SW_South_BC.dfs2|
             item_number = 1
-            item_name = 'P1: Energy density'
+            item_name = '7_56: Energy density'
             type_of_soft_start = 1
             soft_time_interval = 0.0
             reference_values = 0.0, 8.0, 270.0, 5.0, 0.0, 16.0, 270.0, 32.0

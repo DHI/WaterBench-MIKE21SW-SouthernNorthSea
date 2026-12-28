@@ -31,7 +31,7 @@ Target: FemEngineSW
       number_of_dimensions : 2
       submesh : 0
       transect : 0
-      file_name : C:\Users\muje\MIKE SW\Input\Mesh_8000_elems.mesh
+      file_name : C:\Users\muje\MIKE SW\input\Mesh_8000_elems.mesh
       check_mesh : 1 (default)
       datum_depth : 0
       minimum_depth : -5
@@ -289,11 +289,11 @@ Target: FemEngineSW
   
         format : 3
         soft_time_interval : 0
-        file_name : C:\Users\muje\MIKE SW\Input/AreaHD.dfsu
+        file_name : C:\Users\muje\MIKE SW\input/AreaHD.dfsu
         item_number : 1
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\muje\MIKE SW\Input/AreaHD.dfsu
+  File   : C:\Users\muje\MIKE SW\input/AreaHD.dfsu
   Title  : Area
 
   Start date  Start time  Sets   Interval  Unit
@@ -327,12 +327,12 @@ Target: FemEngineSW
         type : 2
         format : 3
         soft_time_interval : 0
-        file_name : C:\Users\muje\MIKE SW\Input\Wind.dfs2
+        file_name : C:\Users\muje\MIKE SW\Input_20261222\Wind.dfs2
         item_number_for_x_velocity : 1
         item_number_for_y_velocity : 2
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\muje\MIKE SW\Input\Wind.dfs2
+  File   : C:\Users\muje\MIKE SW\Input_20261222\Wind.dfs2
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -491,7 +491,7 @@ Target: FemEngineSW
       Section: CODE_2 ------------------------------------------------
           type : 5
           format : 1
-          file_name : C:\Users\muje\MIKE SW\Input\SW_South_BC.dfs2
+          file_name : C:\Users\muje\MIKE SW\input\SW_South_BC.dfs2
           item_number : 1
           type_of_soft_start : 1
           soft_time_interval : 0
@@ -502,7 +502,7 @@ Target: FemEngineSW
       Section: CODE_31 -----------------------------------------------
           type : 5
           format : 1
-          file_name : C:\Users\muje\MIKE SW\Input\SW_NorthEast_BC.dfs2
+          file_name : C:\Users\muje\MIKE SW\input\SW_NorthEast_BC.dfs2
           item_number : 1
           type_of_soft_start : 1
           soft_time_interval : 0
@@ -510,7 +510,7 @@ Target: FemEngineSW
           type_of_time_interpolation : 1
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\muje\MIKE SW\Input\SW_NorthEast_BC.dfs2
+  File   : C:\Users\muje\MIKE SW\input\SW_NorthEast_BC.dfs2
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -530,7 +530,7 @@ Target: FemEngineSW
       Section: CODE_32 -----------------------------------------------
           type : 5
           format : 1
-          file_name : C:\Users\muje\MIKE SW\Input\SW_North_BC.dfs2
+          file_name : C:\Users\muje\MIKE SW\input\SW_North_BC.dfs2
           item_number : 1
           type_of_soft_start : 1
           soft_time_interval : 0
@@ -538,7 +538,7 @@ Target: FemEngineSW
           type_of_time_interpolation : 1
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\muje\MIKE SW\Input\SW_North_BC.dfs2
+  File   : C:\Users\muje\MIKE SW\input\SW_North_BC.dfs2
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -558,7 +558,7 @@ Target: FemEngineSW
       Section: CODE_33 -----------------------------------------------
           type : 5
           format : 1
-          file_name : C:\Users\muje\MIKE SW\Input\SW_NorthWest_BC.dfs2
+          file_name : C:\Users\muje\MIKE SW\input\SW_NorthWest_BC.dfs2
           item_number : 1
           type_of_soft_start : 1
           soft_time_interval : 0
@@ -573,7 +573,7 @@ Target: FemEngineSW
 
       Section: OUTPUT_1 ----------------------------------------------
           include : 1
-          file_name : C:\Users\muje\MIKE SW\Input\DWF_Setup.sw - Result Files\Area.dfsu
+          file_name : C:\Users\muje\MIKE SW\Input_20261222\DWF_Setup.sw - Result Files\Area.dfsu
           title : Output 1
           type : 1
           format : 2
@@ -711,7 +711,7 @@ Target: FemEngineSW
 
       Section: OUTPUT_2 ----------------------------------------------
           include : 1
-          file_name : C:\Users\muje\MIKE SW\Input\DWF_Setup.sw - Result Files\Points_spectral.dfsu
+          file_name : C:\Users\muje\MIKE SW\Input_20261222\DWF_Setup.sw - Result Files\Points_spectral.dfsu
           title : Output 2
           type : 4
           format : 0
@@ -867,7 +867,7 @@ Target: FemEngineSW
  
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\muje\MIKE SW\Input\DWF_Setup.sw - Result Files\Area.dfsu
+  File   : C:\Users\muje\MIKE SW\Input_20261222\DWF_Setup.sw - Result Files\Area.dfsu
   Title  : Output 1
 
   Start date  Start time  Sets   Interval  Unit
@@ -895,7 +895,7 @@ Target: FemEngineSW
  
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\muje\MIKE SW\Input\DWF_Setup.sw - Result Files\Points_spectral.dfsu
+  File   : C:\Users\muje\MIKE SW\Input_20261222\DWF_Setup.sw - Result Files\Points_spectral.dfsu
   Title  : Output 2
 
   Start date  Start time  Sets   Interval  Unit

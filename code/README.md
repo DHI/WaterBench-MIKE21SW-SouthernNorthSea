@@ -15,12 +15,12 @@ The code folder is organized in the following way
     + Link: [`model_validation_altimetry`](model_validation_altimetry.ipynb)
     + Notebook validating model results against **satellite altimetry observations**.  
 - model_validation_wave_direction.ipynb
-    + Link: [`model_validation_period_and_direction`](model_validation_wave_direction.ipynb)
+    + Link: [`model_validation_wave_direction`](model_validation_wave_direction.ipynb)
     + Notebook for model validation of **mean wave direction**.  
-- model_validation_wave_heigt.ipynb
+- model_validation_wave_height.ipynb
     + Link: [`model_validation_wave_height`](model_validation_wave_height.ipynb)
     + Notebook validating model results against observations of **significant wave height**.  
-- model_validation_period_and_direction.ipynb
+- model_validation_wave_period.ipynb
     + Link: [`model_validation_wave_period`](model_validation_wave_period.ipynb)
     + Notebook for model validation of **peak wave period**.  
 - helper.py

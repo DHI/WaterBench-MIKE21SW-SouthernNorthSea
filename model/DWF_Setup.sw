@@ -19,7 +19,7 @@
       transect_end_point = 1.0, 0.0
       transect_npoints = 100
       number_of_meshes = 1
-      file_name = |.\Mesh_8000_elems.mesh|
+      file_name = |..\Input/Mesh_8000_elems.mesh|
       type_of_reordering = 1
       number_of_domains = 16
       coordinate_type = 'LONG/LAT'
@@ -186,7 +186,7 @@
          format = 3
          soft_time_interval = 0.0
          constant_level = 0.0
-         file_name = |..\Input_20261222/AreaHD.dfsu|
+         file_name = |..\Input/AreaHD.dfsu|
          item_number = 1
          item_name = 'Surface elevation'
       EndSect  // DEPTH
@@ -200,7 +200,7 @@
          soft_time_interval = 0.0
          constant_x_velocity = 0.0
          constant_y_velocity = 0.0
-         file_name = |..\Input_20261222/AreaHD.dfsu|
+         file_name = |..\Input/AreaHD.dfsu|
          item_number_for_x_velocity = 2
          item_number_for_y_velocity = 3
          item_name_for_x_velocity = 'U velocity'
@@ -213,7 +213,7 @@
          format = 3
          constant_speed = 0.0
          constant_direction = 0.0
-         file_name = |.\Wind.dfs2|
+         file_name = |..\Input/Wind.dfs2|
          item_number_for_x_velocity = 1
          item_number_for_y_velocity = 2
          item_name_for_x_velocity = 'U'
@@ -558,7 +558,7 @@
             type = 5
             format = 1
             constant_values = 1.0, 8.0, 270.0, 5.0, 0.1, 16.0, 270.0, 32.0
-            file_name = |.\SW_NorthWest_BC.dfs2|
+            file_name = |..\Input/SW_NorthWest_BC.dfs2|
             item_number = 1
             item_name = '0_56: Energy density'
             type_of_soft_start = 1
@@ -592,7 +592,7 @@
             type = 5
             format = 1
             constant_values = 1.0, 8.0, 270.0, 5.0, 0.1, 16.0, 270.0, 32.0
-            file_name = |.\SW_South_BC.dfs2|
+            file_name = |..\Input/SW_South_BC.dfs2|
             item_number = 1
             item_name = '7_56: Energy density'
             type_of_soft_start = 1
@@ -626,7 +626,7 @@
             type = 5
             format = 1
             constant_values = 1.0, 8.0, 270.0, 5.0, 0.1, 16.0, 270.0, 32.0
-            file_name = |.\SW_North_BC.dfs2|
+            file_name = |..\Input/SW_North_BC.dfs2|
             item_number = 1
             item_name = '3_56: Energy density'
             type_of_soft_start = 1
@@ -660,7 +660,7 @@
             type = 5
             format = 1
             constant_values = 1.0, 8.0, 270.0, 5.0, 0.1, 16.0, 270.0, 32.0
-            file_name = |.\SW_NorthEast_BC.dfs2|
+            file_name = |..\Input/SW_NorthEast_BC.dfs2|
             item_number = 1
             item_name = '6_56: Energy density'
             type_of_soft_start = 1

@@ -2,6 +2,7 @@
 
 Material for publishing the case on [Zenodo](https://doi.org/10.5281/zenodo.17099653). This folder is part of the GitHub repository only, not the Zenodo archive.
 
+- `checklist.md`: steps for publishing a new version on Zenodo.
 - `zip_repo.py`: zips the repository for Zenodo, excluding hidden folders, `output/` and the large input files. Run it from the repository root.
 - `zip_output_input.ipynb`: zips the full model output and the large input files into separate archives. Run it from this folder.
 - `README_input.md`, `README_output.md`: README files included in the input and output archives.

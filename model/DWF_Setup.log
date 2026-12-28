@@ -1,13 +1,13 @@
-// Created    : 2025-09-12 12:23:38
-// Executable : C:\Program Files (x86)\DHI\MIKE Zero\2024\bin\x64\femenginesw.exe
-// Version    : 22.0.3.17314
+// Created    : 2026-12-22 08:01:43
+// Executable : C:\Program Files (x86)\DHI\MIKE Zero\2027\bin\x64\femenginesw.exe
+// Version    : 25.0.3.20319
 
 
 ======================= Computing Environment ========================
   Local machine name              : vNC10081086-62
   Number of subdomains            : 4
   Local subdomain id              : 0
-  Specified threads per subdomain : 4
+  Specified threads per subdomain : 1
 ======================================================================
 
 
@@ -29,14 +29,16 @@ Target: FemEngineSW
 
   Section: DOMAIN ----------------------------------------------------
       number_of_dimensions : 2
-      file_name : C:\Users\muje\MIKE SW\Input\Mesh_8000_elems.mesh
+      submesh : 0
+      transect : 0
+      file_name : C:\Users\muje\MIKE SW\Input_20261222\Mesh_8000_elems.mesh
       check_mesh : 1 (default)
       datum_depth : 0
       minimum_depth : -5
       thresshold_depth : 5.365665 (default)
 
 
-========================== Mesh information ==========================
+======================= Mesh information - 2D ========================
   Number of elements         : 8058
   Number of faces            : 12294
   Number of nodes            : 4237
@@ -50,7 +52,7 @@ Target: FemEngineSW
 ======================================================================
 
 
-======================== Boundary information ========================
+===================== Boundary information - 2D ======================
 
   number                code    number of points     number of faces
        1                   1                 297                 295
@@ -116,7 +118,7 @@ Target: FemEngineSW
 ======================================================================
 
 
-============== Halo layer information - 2D (subdomain) ===============
+============== Halo layer  information - 2D (subdomain) ==============
 
  Internal layer
 
@@ -149,7 +151,9 @@ Target: FemEngineSW
         formulation : 2
         time_formulation : 2
         type_of_settings : 2
+        type_of_additional_settings : 1 (default)
         use_default_parameters : False (default)
+        transport_calculation : 1 (default)
 
 
     Section: TIME ----------------------------------------------------
@@ -167,6 +171,7 @@ Target: FemEngineSW
         separation_of_wind_sea_and_swell : 4
         c_wave_age : 0.83
         p_wave_age : 1
+        type_of_cutoff_frequency : 2 (default)
         cutoff_factor_mean_frequency : 2.5 (default)
         cutoff_factor_PM_frequency : 3 (default)
         cutoff_mean_frequency_power : -1 (default)
@@ -262,6 +267,7 @@ Target: FemEngineSW
         error_level : 0
         maximum_number_of_errors : 200
         type_of_growth_limiter : 1 (default)
+        maximum_spectral_steepness : 0 (default)
         scheme_of_space_discretization_geographical : 1
         scheme_of_space_discretization_direction : 1
         scheme_of_space_discretization_frequency : 1
@@ -272,6 +278,7 @@ Target: FemEngineSW
         maximum_CFL_number : 1
         dt_min : 0.01
         dt_max : 600
+        output_time : 0
 
 
     Section: DEPTH ---------------------------------------------------
@@ -282,11 +289,11 @@ Target: FemEngineSW
   
         format : 3
         soft_time_interval : 0
-        file_name : C:\Users\muje\MIKE SW\input/AreaHD.dfsu
+        file_name : C:\Users\muje\MIKE SW\Input_20261222/AreaHD.dfsu
         item_number : 1
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\muje\MIKE SW\input/AreaHD.dfsu
+  File   : C:\Users\muje\MIKE SW\Input_20261222/AreaHD.dfsu
   Title  : Area
 
   Start date  Start time  Sets   Interval  Unit
@@ -320,12 +327,12 @@ Target: FemEngineSW
         type : 2
         format : 3
         soft_time_interval : 0
-        file_name : C:\Users\muje\MIKE SW\Input\Wind.dfs2
+        file_name : C:\Users\muje\MIKE SW\Input_20261222\Wind.dfs2
         item_number_for_x_velocity : 1
         item_number_for_y_velocity : 2
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\muje\MIKE SW\Input\Wind.dfs2
+  File   : C:\Users\muje\MIKE SW\Input_20261222\Wind.dfs2
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -346,15 +353,20 @@ Target: FemEngineSW
         linear_growth_coefficient : 0.0015
         shallow_water : 1 (default)
         type_of_air_sea_interaction : 1
+        type_of_coupled_formulation : 1 (default)
+        method_PJ : 1 (default)
+        type_growth_rate : 0 (default)
         growth_parameter : 1.65
         wave_age_tuning_parameter : 0.008
         type_of_background_Charnock_parameter : 1 (default)
         background_Charnock_parameter : 0.02
         use_total_stress_table : False (default)
         use_high_frequency_stress_table : False (default)
+        method_cutoff_frequency : 0 (default)
+        method_high_frequency : 0 (default)
+        su : 0.25 (default)
         type_of_wave_stress_limiter : 2 (default)
         maximum_wave_stress : 5 (default)
-        su : 0.25 (default)
         type_of_swell_dissipation : 2 (default)
         s1 : 0.66 (default)
         s2 : -0.018 (default)
@@ -409,7 +421,9 @@ Target: FemEngineSW
 
     Section: BOTTOM_FRICTION -----------------------------------------
         type : 3
+        formulation_fw : 1
         constant_fc : 0
+        zone : 1 (default)
 
 
       Section: NIKURADSE_ROUGHNESS -----------------------------------
@@ -477,7 +491,7 @@ Target: FemEngineSW
       Section: CODE_2 ------------------------------------------------
           type : 5
           format : 1
-          file_name : C:\Users\muje\MIKE SW\Input\SW_South_BC.dfs2
+          file_name : C:\Users\muje\MIKE SW\Input_20261222\SW_South_BC.dfs2
           item_number : 1
           type_of_soft_start : 1
           soft_time_interval : 0
@@ -488,7 +502,7 @@ Target: FemEngineSW
       Section: CODE_31 -----------------------------------------------
           type : 5
           format : 1
-          file_name : C:\Users\muje\MIKE SW\Input\SW_NorthEast_BC.dfs2
+          file_name : C:\Users\muje\MIKE SW\Input_20261222\SW_NorthEast_BC.dfs2
           item_number : 1
           type_of_soft_start : 1
           soft_time_interval : 0
@@ -496,7 +510,7 @@ Target: FemEngineSW
           type_of_time_interpolation : 1
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\muje\MIKE SW\Input\SW_NorthEast_BC.dfs2
+  File   : C:\Users\muje\MIKE SW\Input_20261222\SW_NorthEast_BC.dfs2
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -516,7 +530,7 @@ Target: FemEngineSW
       Section: CODE_32 -----------------------------------------------
           type : 5
           format : 1
-          file_name : C:\Users\muje\MIKE SW\Input\SW_North_BC.dfs2
+          file_name : C:\Users\muje\MIKE SW\Input_20261222\SW_North_BC.dfs2
           item_number : 1
           type_of_soft_start : 1
           soft_time_interval : 0
@@ -524,7 +538,7 @@ Target: FemEngineSW
           type_of_time_interpolation : 1
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\muje\MIKE SW\Input\SW_North_BC.dfs2
+  File   : C:\Users\muje\MIKE SW\Input_20261222\SW_North_BC.dfs2
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -544,7 +558,7 @@ Target: FemEngineSW
       Section: CODE_33 -----------------------------------------------
           type : 5
           format : 1
-          file_name : C:\Users\muje\MIKE SW\Input\SW_NorthWest_BC.dfs2
+          file_name : C:\Users\muje\MIKE SW\Input_20261222\SW_NorthWest_BC.dfs2
           item_number : 1
           type_of_soft_start : 1
           soft_time_interval : 0
@@ -559,7 +573,7 @@ Target: FemEngineSW
 
       Section: OUTPUT_1 ----------------------------------------------
           include : 1
-          file_name : C:\Users\muje\MIKE SW\Input\DWF_Setup.sw - Result Files\Area.dfsu
+          file_name : C:\Users\muje\MIKE SW\Input_20261222\DWF_Setup.sw - Result Files\Area.dfsu
           title : Output 1
           type : 1
           format : 2
@@ -599,6 +613,7 @@ Target: FemEngineSW
               Particle_velocities : 0
               Wave_power : 0
               Surface_Stokes_drift : 0
+              Near_bed_wave_kinematics : 0
 
 
           Section: Wind_sea_parameters -------------------------------
@@ -616,6 +631,7 @@ Target: FemEngineSW
               Particle_velocities : 0
               Wave_power : 0
               Surface_Stokes_drift : 0
+              Near_bed_wave_kinematics : 0
 
 
           Section: Swell_parameters ----------------------------------
@@ -633,6 +649,7 @@ Target: FemEngineSW
               Particle_velocities : 0
               Wave_power : 0
               Surface_Stokes_drift : 0
+              Near_bed_wave_kinematics : 0
 
 
         Section: INPUT_PARAMETERS ------------------------------------
@@ -663,6 +680,8 @@ Target: FemEngineSW
             Area : 0
             Breaking_index : 0
             Iribarren_number : 0 (default)
+            Wave_induced_stress : 0 (default)
+            Tauw_high_frequency : 0 (default)
           coordinate_type : LONG/LAT
 
 
@@ -692,7 +711,7 @@ Target: FemEngineSW
 
       Section: OUTPUT_2 ----------------------------------------------
           include : 1
-          file_name : C:\Users\muje\MIKE SW\Input\DWF_Setup.sw - Result Files\Points_spectral.dfsu
+          file_name : C:\Users\muje\MIKE SW\Input_20261222\DWF_Setup.sw - Result Files\Points_spectral.dfsu
           title : Output 2
           type : 4
           format : 0
@@ -704,12 +723,12 @@ Target: FemEngineSW
           time_step_frequency : 1
           number_of_variables : 0 (default)
           interpolation_type : 2
-          interpolation_subtype : 1 (default)
           merge_data : 2 (default)
 
 
         Section: SPECTRAL_PARAMETERS ---------------------------------
             separation_of_wind_sea_and_swell : 5
+            threshold_frequency : 0.125
             wave_energy : 1
             wave_action : 0
             wave_energy_wind_sea : 0
@@ -817,9 +836,24 @@ Target: FemEngineSW
 
 ====================== Point Output Information ======================
 
-  Element      x (degree)      y (degree)           z (m)  code
+  Element  Domain      x (degree)      y (degree)           z (m)
 
-     1465      7.89397533     55.83068067    -20.25902621    12
+      381       4     -0.30707900     54.28393600    -24.10067368
+     1468       4      0.40825633     53.26970967    -11.46564945
+     7992       3      1.82623533     52.47055667    -20.35842180
+     6535       4     -1.49128767     55.19028133    -17.22648748
+      651       2      3.81291533     55.39099300    -30.98787053
+     7230       3      3.27115567     52.00144900    -33.06687927
+     8041       2      4.72900200     54.83663400    -43.31819280
+     7657       3      4.05711867     52.52867900    -24.55781110
+     2327       3      2.95652733     53.81825100    -43.28704453
+     3784       3      3.23152167     53.19546800    -29.70852153
+     2168       2      4.95856767     53.58997067    -24.64439964
+     6126       1      7.89397533     55.83068067    -20.25902621
+      312       3      3.49156433     51.62312467     -8.16677952
+     4409       3      4.16435700     52.90253933    -27.45768293
+     2847       2      4.63176767     53.27085467    -26.60109520
+     4123       3      2.42444700     51.36042500    -28.41081746
 ======================================================================
 
 
@@ -833,7 +867,7 @@ Target: FemEngineSW
  
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\muje\MIKE SW\Input\DWF_Setup.sw - Result Files\Area.dfsu
+  File   : C:\Users\muje\MIKE SW\Input_20261222\DWF_Setup.sw - Result Files\Area.dfsu
   Title  : Output 1
 
   Start date  Start time  Sets   Interval  Unit
@@ -853,15 +887,15 @@ Target: FemEngineSW
 
   Dynamic items:
   Item name            Item type               Minimum    Maximum Unit
-  Sign. Wave Height    Significant wave hei          0   9.679369 meter
-  Peak Wave Period     Wave period            0.785564  23.737379 second
-  Wave Period, T02     Wave period            0.615202  12.970429 second
-  Mean Wave Direction  Mean Wave Direction  1.9004E-08        360 degree
+  Sign. Wave Height    Significant wave hei          0   9.688192 meter
+  Peak Wave Period     Wave period            0.785564   23.73752 second
+  Wave Period, T02     Wave period            0.615572  12.902815 second
+  Mean Wave Direction  Mean Wave Direction    0.000002        360 degree
 ----------------------------------------------------------------------
  
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\muje\MIKE SW\Input\DWF_Setup.sw - Result Files\Points_spectral.dfsu
+  File   : C:\Users\muje\MIKE SW\Input_20261222\DWF_Setup.sw - Result Files\Points_spectral.dfsu
   Title  : Output 2
 
   Start date  Start time  Sets   Interval  Unit
@@ -869,7 +903,7 @@ Target: FemEngineSW
 
   Static items:
   Item name            Item type               Minimum    Maximum Unit
-  Node id              Grid Codes                    1       1369 Integer
+  Node id              Grid Codes                    1       1332 Integer
   X-coord              Latitude/longitude    -1.337873   1.337873 degree
   Y-coord              Latitude/longitude    -1.337873   1.337873 degree
   Z-coord              Item geometry 3-dime        -10        -10 meter
@@ -877,85 +911,85 @@ Target: FemEngineSW
   Element id           Grid Codes                    1       1296 Integer
   Element type         Grid Codes                   25         25 Integer
   No of nodes          Grid Codes                    4          4 Integer
-  Connectivity         Grid Codes                    1       1369 Integer
+  Connectivity         Grid Codes                    1       1332 Integer
   Frequency            Wave frequency         0.032999    1.27297 hertz
   Direction            Wave direction                0   6.108653 radian
 
   Dynamic items:
   Item name            Item type               Minimum    Maximum Unit
-  Nymindegab: Energy d Wave energy density           0   2.030497 meter^2*sec/deg
-  A121_: Energy densit Wave energy density           0   2.470103 meter^2*sec/deg
-  F3platform: Energy d Wave energy density           0   1.676302 meter^2*sec/deg
-  L91_: Energy density Wave energy density           0   1.433288 meter^2*sec/deg
-  WaddenEierlandseGat: Wave energy density           0   0.967512 meter^2*sec/deg
-  6201059: Energy dens Wave energy density           0    0.38684 meter^2*sec/deg
-  Europlatform2: Energ Wave energy density           0   1.061966 meter^2*sec/deg
-  IJmuidenMunitiestort Wave energy density           0   0.823048 meter^2*sec/deg
-  J61: Energy density  Wave energy density           0   1.135111 meter^2*sec/deg
-  K13a_: Energy densit Wave energy density           0   0.790954 meter^2*sec/deg
-  Oosterschelde11: Ene Wave energy density           0   0.328248 meter^2*sec/deg
-  Q1_: Energy density  Wave energy density           0   0.809048 meter^2*sec/deg
-  WesthinderBuoy: Ener Wave energy density           0   0.754751 meter^2*sec/deg
-  6201045: Energy dens Wave energy density           0   1.266744 meter^2*sec/deg
-  6201050: Energy dens Wave energy density           0   0.329759 meter^2*sec/deg
-  6201047: Energy dens Wave energy density           0   2.712297 meter^2*sec/deg
+  Nymindegab: Energy d Wave energy density           0   2.029253 meter^2*sec/deg
+  A121_: Energy densit Wave energy density           0   2.476965 meter^2*sec/deg
+  F3platform: Energy d Wave energy density           0   1.654403 meter^2*sec/deg
+  L91_: Energy density Wave energy density           0   1.396504 meter^2*sec/deg
+  WaddenEierlandseGat: Wave energy density           0   0.940536 meter^2*sec/deg
+  6201059: Energy dens Wave energy density           0   0.367904 meter^2*sec/deg
+  Europlatform2: Energ Wave energy density           0   1.049261 meter^2*sec/deg
+  IJmuidenMunitiestort Wave energy density           0    0.81638 meter^2*sec/deg
+  J61: Energy density  Wave energy density           0   1.099931 meter^2*sec/deg
+  K13a_: Energy densit Wave energy density           0   0.781318 meter^2*sec/deg
+  Oosterschelde11: Ene Wave energy density           0   0.324887 meter^2*sec/deg
+  Q1_: Energy density  Wave energy density           0   0.801756 meter^2*sec/deg
+  WesthinderBuoy: Ener Wave energy density           0   0.740995 meter^2*sec/deg
+  6201045: Energy dens Wave energy density           0   1.194158 meter^2*sec/deg
+  6201050: Energy dens Wave energy density           0   0.324038 meter^2*sec/deg
+  6201047: Energy dens Wave energy density           0   2.616248 meter^2*sec/deg
 ----------------------------------------------------------------------
  
 ======================================================================
 
 
 ================ Spectral Wave Simulation Diagnostic =================
-  Number of time steps         : 179475
+  Number of time steps         : 179482
   Duration time (s)             : 63068400
   Minimum time step (s)         : 195.3125
   Maximum time step (s)         : 500
-  Level factor                  : 3.971879
+  Level factor                  : 3.971769
 ======================================================================
 
 
 ========================= Simulation Timings =========================
   ------------------------------------------------------------------
-  Task                                      CPU time    Elapsed time
+  Task                                              Elapsed time (s)
   ------------------------------------------------------------------
-  Spectral Wave Module                     161639.88       163888.42
-    Update forcings                           351.56          377.81
-    Transport step                          36693.92        37189.57
-    Growth/decay step                       76283.78        77133.44
-    Other calculations                      48306.84        49185.52
+  Spectral Wave Module                                 104374.31
+    Update forcings                                       214.68
+    Transport step                                      29631.46
+    Growth/decay step                                   41136.77
+    Other calculations                                  33390.37
   ------------------------------------------------------------------
-  Total                                    161639.88       163888.42
+  Total                                                104374.31
   ------------------------------------------------------------------
 ======================================================================
 
 
 ===================== MPI Communication Timings ======================
   ------------------------------------------------------------------
-  Task                                      CPU time    Elapsed time
+  Task                                              Elapsed time (s)
   ------------------------------------------------------------------
-  Halo data                                  8360.70         8678.01
-  Additional data                            7304.11         7438.50
+  Halo data                                              4172.72
+  Additional data                                        6701.09
   ------------------------------------------------------------------
-  Total                                     15681.75        16122.92
+  Total                                                 10876.95
   ------------------------------------------------------------------
 ======================================================================
 
 
 ========================== Overall Timings ===========================
   ------------------------------------------------------------------
-  Task                                      CPU time    Elapsed time
+  Task                              CPU time (s)    Elapsed time (s)
   ------------------------------------------------------------------
-  Pre-processing                                0.64            1.85
-  Calculation                              161640.05       163888.63
-  License check                                16.05          211.35
-  Post-processing                             663.62         1311.45
+  Pre-processing                        0.62                1.77
+  Calculation                      104004.33           104374.41
+  License check                        24.84               29.03
+  Post-processing                     358.14              502.16
   ------------------------------------------------------------------
-  Total                                    162320.52       165413.39
+  Total                            104388.23           104907.96
   ------------------------------------------------------------------
 ======================================================================
 
 
 ============================ Memory Usage ============================
-  Peak memory usage (MB)                                      297.06
+  Peak memory usage (MB)                                  329.45
 ======================================================================
 
 

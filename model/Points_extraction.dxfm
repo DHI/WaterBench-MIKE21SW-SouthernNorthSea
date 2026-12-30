@@ -1,0 +1,276 @@
+// Created     : 2026-12-28 8:51:7
+// DLL         : C:\Program Files (x86)\DHI\MIKE Zero\2027\bin\x64\pfs2004.dll
+// Version     : 25.0.3.20319
+
+[DataExtractionFM]
+   [INPUT]
+      Touched = 1
+      file_name = |..\output\Area.dfsu|
+      item_type = 1, 1, 1, 1
+   EndSect  // INPUT
+
+   [OUTPUTS]
+      Touched = 1
+      MzSEPfsListItemCount = 1
+      number_of_outputs = 1
+      [OUTPUT_1]
+         Touched = 1
+         include = 1
+         title = 'Output 1'
+         file_name = 'Points.dfs0'
+         type = 1
+         format = 0
+         type_line = 1
+         type_plane = 2
+         flood_and_dry = 2
+         coordinate_type = 'LONG/LAT'
+         zone = 0
+         input_file_name = ||
+         input_format = 1
+         interpolation_type = 2
+         first_time_step = 0
+         last_time_step = 35038
+         time_step_frequency = 1
+         number_of_points = 17
+         [POINT_1]
+            name = '6201045'
+            x = -0.31852
+            y = 54.29402
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_1
+
+         [POINT_2]
+            name = '6201050'
+            x = 0.44699
+            y = 53.2449
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_2
+
+         [POINT_3]
+            name = '6201059'
+            x = 1.81717
+            y = 52.47586
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_3
+
+         [POINT_4]
+            name = '6201047'
+            x = -1.47835
+            y = 55.18517
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_4
+
+         [POINT_5]
+            name = 'A121'
+            x = 3.81663
+            y = 55.41664
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_5
+
+         [POINT_6]
+            name = 'Europlatform2'
+            x = 3.27639
+            y = 51.99861
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_6
+
+         [POINT_7]
+            name = 'Europlatform3'
+            x = 3.27639
+            y = 51.99861
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_7
+
+         [POINT_8]
+            name = 'F3platform'
+            x = 4.7275
+            y = 54.85389
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_8
+
+         [POINT_9]
+            name = 'IJmuidenMunitiestort'
+            x = 4.05833
+            y = 52.55
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_9
+
+         [POINT_10]
+            name = 'J61'
+            x = 2.95
+            y = 53.81663
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_10
+
+         [POINT_11]
+            name = 'K13a'
+            x = 3.22
+            y = 53.21778
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_11
+
+         [POINT_12]
+            name = 'L91'
+            x = 4.9607
+            y = 53.6138
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_12
+
+         [POINT_13]
+            name = 'Nymindegab'
+            x = 7.941
+            y = 55.81
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_13
+
+         [POINT_14]
+            name = 'Oosterschelde11'
+            x = 3.48122
+            y = 51.64379
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_14
+
+         [POINT_15]
+            name = 'Q1'
+            x = 4.1506
+            y = 52.9264
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_15
+
+         [POINT_16]
+            name = 'WaddenEierlandseGat'
+            x = 4.66167
+            y = 53.27694
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_16
+
+         [POINT_17]
+            name = 'WesthinderBuoy'
+            x = 2.4358
+            y = 51.3811
+            z = -54.09502029418945
+            layer = 1
+         EndSect  // POINT_17
+
+         [LINE]
+            number_of_points = 2
+            [POINT_1]
+               x = -2.4591
+               y = 49.675121
+               z = -103.1900405883789
+            EndSect  // POINT_1
+
+            [POINT_2]
+               x = 8.837038
+               y = 56.0
+               z = -5.0
+            EndSect  // POINT_2
+
+            npoints = 20
+            layer_min = 1
+            layer_max = 0
+         EndSect  // LINE
+
+         [PLANE]
+            number_of_points = 2
+            [POINT_1]
+               x = -2.4591
+               y = 49.675121
+            EndSect  // POINT_1
+
+            [POINT_2]
+               x = 8.837038
+               y = 56.0
+            EndSect  // POINT_2
+
+            layer_min = 1
+            layer_max = 0
+            z_min = -103.1900405883789
+            z_max = -5.0
+            npoints_horizontal = 20
+            npoints_vertical = 10
+         EndSect  // PLANE
+
+         [AREA]
+            number_of_points = 4
+            [POINT_1]
+               x = -2.57206138
+               y = 49.61187220999999
+            EndSect  // POINT_1
+
+            [POINT_2]
+               x = -2.57206138
+               y = 56.06324879
+            EndSect  // POINT_2
+
+            [POINT_3]
+               x = 8.94999938
+               y = 56.06324879
+            EndSect  // POINT_3
+
+            [POINT_4]
+               x = 8.94999938
+               y = 49.61187220999999
+            EndSect  // POINT_4
+
+            type_vertical = 1
+            layer = 1
+            layer_min = 1
+            layer_max = 0
+            orientation = 0.0
+            x_origo = -2.4591
+            x_ds = 0.5945335789473684
+            x_npoints = 20
+            y_origo = 49.675121
+            y_ds = 0.5945335789473684
+            y_npoints = 12
+            z_origo = -103.1900405883789
+            z_ds = 11.46556006537543
+            z_npoints = 10
+            z = -54.09502029418945
+            dz = 1.0
+            percentage_depth = 50.0
+         EndSect  // AREA
+
+         [PARAMETERS_2D]
+            Touched = 0
+            ITEM_1 = 1
+            ITEM_2 = 1
+            ITEM_3 = 1
+            ITEM_4 = 1
+         EndSect  // PARAMETERS_2D
+
+         [PARAMETERS_3D]
+            Touched = 0
+            ITEM_1 = 1
+            ITEM_2 = 1
+            ITEM_3 = 1
+            ITEM_4 = 1
+         EndSect  // PARAMETERS_3D
+
+         [Discharge]
+            Touched = 0
+         EndSect  // Discharge
+
+      EndSect  // OUTPUT_1
+
+   EndSect  // OUTPUTS
+
+EndSect  // DataExtractionFM
+

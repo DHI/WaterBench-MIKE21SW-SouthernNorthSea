@@ -9,9 +9,9 @@ This dataset is part of the **WaterBench** series by DHI, supporting open resear
 Files:
 
 * **README**. Description of dataset with details on citations, data processing, and background information. 
-* **WaterBench-MIKE21SW-SouthernNorthSea.zip**: model setup, input data (e.g., boundary conditions, wind), observational data, and code for data exploration and model validation. 
+* **WaterBench-MIKE21SW-SouthernNorthSea.zip**: model setup, input data (mesh and boundary conditions), observational data, a one-week sample of the results, and code for data exploration and model validation. 
 * **MIKE21SW-SouthernNorthSea-output.zip**: 2-years model result files `Area.dfsu`, `Points.dfs0` and `Points_spectral.dfsu` (~7.5 GB).
-* **MIKE21SW-SouthernNorthSea-input.zip**: wind input data and hydrodynamic area file for the model(~4 GB).
+* **MIKE21SW-SouthernNorthSea-input.zip**: wind input data `Wind.dfs2` and hydrodynamic area file `AreaHD.dfsu` (~4 GB). Place both files in `input/` before running the model.
 
 
 ## DOI

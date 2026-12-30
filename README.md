@@ -35,6 +35,7 @@ The repository is organized in the following way
 - requirements.txt
 - model
     + MIKE SW model setup file (.sw)
+    + setup file for extracting the model results at the observation stations (.dxfm)
     + log file (.log)
 - input
     + meteorological forcing (wind)
@@ -104,7 +105,7 @@ The model outputs are provided both as point timeseries (dfs0) and as time-varyi
 | Zero crossing period | second | T02 |
 | Mean wave direction | degree | Mdir |
 
-The simulation writes `Area.dfsu` and `Points_spectral.dfsu`. `Points.dfs0` is not written by the simulation; it is extracted from `Area.dfsu` at the observation stations.
+The simulation writes `Area.dfsu` and `Points_spectral.dfsu`. `Points.dfs0` is not written by the simulation; it is extracted from `Area.dfsu` at the observation stations with `model/Points_extraction.dxfm`. To validate your own simulation, follow the steps in the [model README](model/README.md#extracting-pointsdfs0).
 
 These results are provided as a separate file on [Zenodo](https://doi.org/10.5281/zenodo.17099653). The benchmark simulation was run with MIKE 2027.
 After running a simulation, a log file is generated. For the benchmark simulation, this log file is available in the [/model](/model) folder and contains details on parameter settings and runtime.

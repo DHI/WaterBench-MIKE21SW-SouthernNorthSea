@@ -594,7 +594,7 @@
             constant_values = 1.0, 8.0, 270.0, 5.0, 0.1, 16.0, 270.0, 32.0
             file_name = |..\input\SW_South_BC.dfs2|
             item_number = 1
-            item_name = '7_56: Energy density'
+            item_name = 'P1: Energy density'
             type_of_soft_start = 1
             soft_time_interval = 0.0
             reference_values = 0.0, 8.0, 270.0, 5.0, 0.0, 16.0, 270.0, 32.0

@@ -130,7 +130,7 @@ Below is an example comparison between observational data from a measurement sta
 ## Data processing
 Only active stations and buoys were included in the analysis, and all timestamps were converted to UTC.
 The following processing steps were applied to specific observation types.
-- **Wave height observations**: A few outliers and zero observations (caused by a station malfunction) were removed.
+- **Wave height observations**: A few outliers (stations 6201045, 6201047 and Nymindegab) and a period of near-zero observations caused by a station malfunction (station 6201045, 25 to 31 January 2022) were removed. The peak wave periods at the same times were removed as well. See `.preprocessing/clean_station_data.ipynb` in the [GitHub repository](https://github.com/DHI/WaterBench-MIKE21SW-SouthernNorthSea).
 - **Peak wave period observations**: Values were only considered when the significant wave height is larger than 1.0 m, as lower wave heights may result in inaccurate measurements of the peak wave period due to the discrete nature of the parameter.
 - **Mean wave direction observations**: Treated as directional data, with circular statistics applied when calculating error metrics.
 - **Altimetry data**: Only data points marked as "good" by quality flags are included.

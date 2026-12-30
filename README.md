@@ -51,7 +51,7 @@ The repository is organized in the following way
 - output_sample
     + a reduced MIKE model result data file (.dfsu and .dfs0)
 - .preprocessing (GitHub only)
-    + notebooks used to prepare the input and observation data
+    + notebooks used to prepare the input and observation data, and the observations as csv files
 - .publish (GitHub only)
     + scripts and text for the Zenodo publication
 
